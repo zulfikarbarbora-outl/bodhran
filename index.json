@@ -1,0 +1,112 @@
+{
+  "library": "bodhran.sldf",
+  "format": "flac",
+  "fileCount": 17,
+  "totalSizeBytes": 2664977,
+  "generatedAt": "2026-08-15T00:19:26.393541+00:00",
+  "files": [
+    {
+      "file": "345636.flac",
+      "name": "345636",
+      "size": 163903,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345635.flac",
+      "name": "345635",
+      "size": 94514,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345634.flac",
+      "name": "345634",
+      "size": 149810,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345633.flac",
+      "name": "345633",
+      "size": 180463,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345632.flac",
+      "name": "345632",
+      "size": 186484,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345631.flac",
+      "name": "345631",
+      "size": 101904,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345630.flac",
+      "name": "345630",
+      "size": 168907,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345629.flac",
+      "name": "345629",
+      "size": 130429,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345628.flac",
+      "name": "345628",
+      "size": 106833,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345627.flac",
+      "name": "345627",
+      "size": 163399,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345626.flac",
+      "name": "345626",
+      "size": 209887,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345625.flac",
+      "name": "345625",
+      "size": 71936,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345624.flac",
+      "name": "345624",
+      "size": 146548,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345623.flac",
+      "name": "345623",
+      "size": 248759,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345622.flac",
+      "name": "345622",
+      "size": 147287,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345621.flac",
+      "name": "345621",
+      "size": 158017,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    },
+    {
+      "file": "345620.flac",
+      "name": "345620",
+      "size": 235897,
+      "note": "Transcoded from .MP3 (lossy source \u2014 no lossless upstream)"
+    }
+  ],
+  "note": "Transcoded from lossy source (transcoded from lossy OGG/MP3 source)"
+}
